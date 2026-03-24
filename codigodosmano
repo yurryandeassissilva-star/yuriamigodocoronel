@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head></head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>meu site</title>
+
+      <link rel="stylesheet" href="style.css">
+
+      <style>
+            .box-azul{
+                  background:blue;
+                  color:white
+                  width: 300px;
+                  padding: 15px;
+                  margin: 10px;
+                  border-radius: 10px;
+            }
+            .box-vermelho {
+                  background:red;
+                  color:white:
+                  width: 300px;
+                  padding:15px;
+                  margin: 10px;
+                  border-radius: 10px;
+            
+
+            }
+      </style>
+</head>
+<body>
+      <div class="box-azul">
+            <ul>
+                  <li> ele e meu amigo demais mesmo sendo corno</li>
+                  <li>casado pegador de menina</li>
+                  <li>br toma um copao</li>
+                  <li>quando o nicolau sair do exercito</li>
+            </ul>
+           </div>
+            <div class="box-azul">
+            <ol>
+                  <li> ele e meu amigo demais mesmo sendo corno</li>
+                  <li>casado pegador de menina</li>
+                  <li>br toma um copao</li>
+                  <li>quando o nicolau sair do exercito</li>
+            </ol>
+      </div>
+      <div class="box-vermelho">
+            <ul>
+                  <li> ele e meu amigo demais mesmo sendo corno</li>
+                  <li>casado pegador de menina</li>
+                  <li>br toma um copao</li>
+                  <li>quando o nicolau sair do exercito</li>
+            </ul>
+
+      </div>
+     <div class="box-vermelho">
+      <ol>
+                  <li> ele e meu amigo demais mesmo sendo corno</li>
+                  <li>casado pegador de menina</li>
+                  <li>br toma um copao</li>
+                  <li>quando o nicolau sair do exercito</li>
+            </ol>
+      </div>
+</body>
+            
+      
+
+
+
